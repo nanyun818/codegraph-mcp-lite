@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codegraph-mcp-lite"
+version = "0.1.0"
+description = "Zero-dependency local codebase knowledge graph, call-chain tracer & refactor blast-radius MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "nanyun818" }
+]
+keywords = [
+  "ai",
+  "ai-agents",
+  "mcp",
+  "code-graph",
+  "call-graph",
+  "static-analysis",
+  "context-engineering",
+  "coding-agent",
+  "sqlite-fts5"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Code Generators",
+  "Topic :: Software Development :: Quality Assurance"
+]
+dependencies = []
+
+[project.scripts]
+codegraph-mcp-lite = "codegraph_mcp_lite.cli:main"
+codegraph-mcp-lite-server = "codegraph_mcp_lite.mcp_server:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
